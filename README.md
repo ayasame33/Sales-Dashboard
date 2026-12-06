@@ -147,7 +147,7 @@ Key analysis includes:
 - Channel & Order Status
 - Region and Year filtering
 
-![Branches & Team](images/dashboard-branches-team.png)
+![Branches & Team](images/branches-team.png)
 
 ---
 
