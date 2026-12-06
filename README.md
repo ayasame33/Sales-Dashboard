@@ -105,7 +105,7 @@ Provides a high-level view of overall sales performance, including:
 - Geographic Sales Distribution
 - Region and Year filtering
 
-![Executive Overview](images/dashboard-executive-overview.png)
+![Executive Overview](images/executive-overview.png)
 
 ---
 
