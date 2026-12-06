@@ -126,7 +126,7 @@ Key analysis includes:
 - Top 5 Customers
 - Category and Year filtering
 
-![Products & Customers](images/dashboard-products-customers.png)
+![Products & Customers](images/products-customers.png)
 
 ---
 
